@@ -1,0 +1,488 @@
+{
+ "updated": "2026-12-24T18:00:00Z",
+ "events": [
+  {
+   "id": "2027-01-16",
+   "name": "Rodriguez vs. Garcia",
+   "place": "Dallas, Texas",
+   "bouts": [
+    {
+     "id": "1",
+     "weight": "Featherweight",
+     "card": "Main card",
+     "main": true,
+     "locks": "2027-01-17T01:00:00Z",
+     "a": {
+      "name": "Yair Rodriguez",
+      "record": "21-5",
+      "odds": 114
+     },
+     "b": {
+      "name": "Steve Garcia",
+      "record": "19-6",
+      "odds": -135
+     },
+     "result": null
+    },
+    {
+     "id": "2",
+     "weight": "Welterweight",
+     "card": "Main card",
+     "locks": "2027-01-17T01:00:00Z",
+     "a": {
+      "name": "Daniel Rodriguez",
+      "record": "20-6",
+      "odds": -110
+     },
+     "b": {
+      "name": "Roberto Soldić",
+      "record": "22-4",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "3",
+     "weight": "Welterweight",
+     "card": "Main card",
+     "locks": "2027-01-17T01:00:00Z",
+     "a": {
+      "name": "Geoff Neal",
+      "record": "16-8",
+      "odds": -110
+     },
+     "b": {
+      "name": "Chris Curtis",
+      "record": "32-13",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "4",
+     "weight": "Welterweight",
+     "card": "Main card",
+     "locks": "2027-01-17T01:00:00Z",
+     "a": {
+      "name": "Chidi Njokuani",
+      "record": "26-12",
+      "odds": -110
+     },
+     "b": {
+      "name": "Ignacio Bahamondes",
+      "record": "18-7",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "5",
+     "weight": "Heavyweight",
+     "card": "Main card",
+     "locks": "2027-01-17T01:00:00Z",
+     "a": {
+      "name": "Ryan Spann",
+      "record": "24-12",
+      "odds": -110
+     },
+     "b": {
+      "name": "Louie Sutherland",
+      "record": "11-6",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "6",
+     "weight": "Heavyweight",
+     "card": "Prelims",
+     "locks": "2027-01-16T22:00:00Z",
+     "a": {
+      "name": "Kennedy Nzechukwu",
+      "record": "14-7-1",
+      "odds": -110
+     },
+     "b": {
+      "name": "Elisha Ellison",
+      "record": "5-3",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "7",
+     "weight": "Middleweight",
+     "card": "Prelims",
+     "locks": "2027-01-16T22:00:00Z",
+     "a": {
+      "name": "Gilbert Urbina",
+      "record": "8-5",
+      "odds": -110
+     },
+     "b": {
+      "name": "Robert Valentin",
+      "record": "13-6",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "8",
+     "weight": "Flyweight",
+     "card": "Prelims",
+     "locks": "2027-01-16T22:00:00Z",
+     "a": {
+      "name": "Alden Coria",
+      "record": "13-4",
+      "odds": -110
+     },
+     "b": {
+      "name": "Michael Aljarouj",
+      "record": "13-4",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "9",
+     "weight": "Lightweight",
+     "card": "Prelims",
+     "locks": "2027-01-16T22:00:00Z",
+     "a": {
+      "name": "Diego Ferreira",
+      "record": "20-7",
+      "odds": -110
+     },
+     "b": {
+      "name": "MarQuel Mederos",
+      "record": "12-1-1",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "10",
+     "weight": "Lightweight",
+     "card": "Prelims",
+     "locks": "2027-01-16T22:00:00Z",
+     "a": {
+      "name": "Magomed Zaynukov",
+      "record": "9-0",
+      "odds": -110
+     },
+     "b": {
+      "name": "Piero Guaylupo",
+      "record": "12-0",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "11",
+     "weight": "Bantamweight",
+     "card": "Prelims",
+     "locks": "2027-01-16T22:00:00Z",
+     "a": {
+      "name": "John Garza",
+      "record": "6-2",
+      "odds": -110
+     },
+     "b": {
+      "name": "Toshiomi Kazama",
+      "record": "11-5",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "12",
+     "weight": "Heavyweight",
+     "card": "Prelims",
+     "locks": "2027-01-16T22:00:00Z",
+     "a": {
+      "name": "Steven Asplund",
+      "record": "8-2",
+      "odds": -110
+     },
+     "b": {
+      "name": "Gokhan Saricam",
+      "record": "12-2",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "13",
+     "weight": "Women's Strawweight",
+     "card": "Prelims",
+     "locks": "2027-01-16T22:00:00Z",
+     "a": {
+      "name": "Sam Hughes",
+      "record": "11-7",
+      "odds": -110
+     },
+     "b": {
+      "name": "Karolina Kowalkiewicz",
+      "record": "16-10",
+      "odds": -110
+     },
+     "result": null
+    }
+   ]
+  },
+  {
+   "id": "2027-01-23",
+   "name": "Bonfim vs. Brady",
+   "place": "Las Vegas, Nevada",
+   "bouts": [
+    {
+     "id": "1",
+     "weight": "Welterweight",
+     "card": "Main card",
+     "main": true,
+     "locks": "2027-01-24T01:00:00Z",
+     "a": {
+      "name": "Sean Brady",
+      "record": "",
+      "odds": -140
+     },
+     "b": {
+      "name": "Gabriel Bonfim",
+      "record": "",
+      "odds": 120
+     },
+     "result": null
+    },
+    {
+     "id": "2",
+     "weight": "Featherweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Pat Sabatini",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Vinicius Oliveira",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "3",
+     "weight": "Welterweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Neil Magny",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Daniil Donchenko",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "4",
+     "weight": "Middleweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Azamat Bekoev",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Eric McConico",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "5",
+     "weight": "Featherweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Yadier del Valle",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Ezra Elliot",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "6",
+     "weight": "Light Heavyweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Damian Piwowarczyk",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Felipe Franco",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "7",
+     "weight": "Middleweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Trent Miller",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Nick Klein",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "8",
+     "weight": "Featherweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Ramon Taveras",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Roman Puga",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "9",
+     "weight": "Featherweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Jamall Emmers",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Ramiro Jimenez",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "10",
+     "weight": "Women's Strawweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Anna Melisano",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Marina Spasić",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "11",
+     "weight": "Welterweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Ty Miller",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Christopher Alvidrez",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    },
+    {
+     "id": "12",
+     "weight": "Women's Bantamweight",
+     "card": "Undercard",
+     "locks": "2027-01-23T22:00:00Z",
+     "a": {
+      "name": "Smilla Sundell",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Melissa Mullins",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    }
+   ]
+  },
+  {
+   "id": "2027-01-30",
+   "name": "Van vs. Kape",
+   "place": "Toronto, Canada",
+   "bouts": [
+    {
+     "id": "1",
+     "weight": "Flyweight title",
+     "card": "Main card",
+     "main": true,
+     "locks": "2027-01-31T01:00:00Z",
+     "a": {
+      "name": "Joshua Van",
+      "record": "18-2",
+      "odds": -115
+     },
+     "b": {
+      "name": "Manel Kape",
+      "record": "23-7",
+      "odds": -105
+     },
+     "result": null
+    },
+    {
+     "id": "2",
+     "weight": "Interim welterweight title",
+     "card": "Main card",
+     "locks": "2027-01-31T01:00:00Z",
+     "a": {
+      "name": "Carlos Prates",
+      "record": "",
+      "odds": -110
+     },
+     "b": {
+      "name": "Michael Morales",
+      "record": "",
+      "odds": -110
+     },
+     "result": null
+    }
+   ]
+  }
+ ]
+}
